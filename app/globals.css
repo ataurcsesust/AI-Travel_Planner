@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-base-950 text-slate-100 antialiased;
+  background-image: theme("backgroundImage.grid-glow");
+  background-attachment: fixed;
+}
+
+::selection {
+  @apply bg-accent-500/40 text-white;
+}
+
+.glass-card {
+  @apply bg-base-850/70 border border-white/5 backdrop-blur-sm;
+}
+
+.gradient-text {
+  @apply bg-gradient-to-r from-accent-400 via-fuchsia-400 to-teal-400 bg-clip-text text-transparent;
+}
+
+@keyframes fade-in-up {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fade-in-up {
+  animation: fade-in-up 0.5s ease-out both;
+}
